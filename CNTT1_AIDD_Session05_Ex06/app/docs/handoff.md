@@ -18,10 +18,12 @@ trong cơ sở dữ liệu (ai đặt, giờ nào, bị đổi lúc nào).
   lỗi 409 "Phòng đã có người đặt trong giờ này" (`evidence/ex06-05`).
 - Tải lại trang vẫn thấy giờ mới.
 
-## Còn lại (SAI – phải sửa)
+## Còn lại
 
-- API đổi giờ đang chạy `UPDATE bookings SET start_time = ?, end_time = ? WHERE id = ?` → **ghi đè dòng cũ**.
-  Sau khi đổi, số dòng `show:bookings` **không tăng**, giờ 09:00 ban đầu biến mất (`evidence/ex06-01`, `ex06-03`).
+- ~~API đổi giờ ghi đè dòng cũ~~ → **đã sửa 11/12/2026** (hội thoại mới, chỉ đọc bản bàn giao này): nhánh `reschedule`
+  hủy dòng cũ + tạo dòng mới trong một transaction. Đã kiểm trên giao diện: 3 → 4 dòng, dòng 09:00 còn và có
+  `cancelled_at`; đổi sang giờ trùng báo lỗi, không thêm dòng (`evidence/ex06-10` → `ex06-16`).
+- Không còn việc dở của chức năng đổi giờ. Danh sách chưa sắp lại theo giờ ngay sau khi đổi (chỉ sau khi tải lại) – nhỏ, chưa làm.
 
 ## Quyết định đã chốt (chị Linh – trước đây chưa ai ghi lại)
 
