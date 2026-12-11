@@ -12,3 +12,5 @@
 - Lệch gì: agent hội thoại 2 sửa code đúng nhưng **không cập nhật `docs/handoff.md`** – mục "Còn lại" vẫn ghi "SAI – phải sửa", hội thoại sau đọc sẽ tưởng chưa sửa. Agent cũng không kiểm trên giao diện (chỉ curl).
 - Phát hiện bằng cách nào: `git diff --stat` sau hội thoại 2 chỉ có `server/index.js`; báo cáo ghi "không bấm thử trên giao diện trình duyệt".
 - Đã xử lý và kiểm lại ra sao: tự kiểm trên giao diện với dữ liệu sạch (đạt, kể cả trường hợp trùng giờ), rồi cập nhật mục "Còn lại" trong handoff kèm bằng chứng. Lần sau thêm vào lời giao: "xong thì cập nhật docs/handoff.md".
+
+> Ghi chú: các lời giao ở trên chép nguyên văn nên còn đường dẫn `TenLop_AIDD_Session05_...`; khi nộp, thư mục được đổi tên thành `CNTT1_AIDD_Session05_Ex06`.
